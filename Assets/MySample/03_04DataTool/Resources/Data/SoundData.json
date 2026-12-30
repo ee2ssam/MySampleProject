@@ -1,0 +1,30 @@
+{
+    "data": [
+        {
+            "Id": 0,
+            "Name": "NewSound",
+            "Type": 0,
+            "ClipPath": "",
+            "ClipName": "",
+            "isLoop": false,
+            "volume": 1.0,
+            "pitch": 1.0,
+            "spatialBlend": 0.0,
+            "minDistance": 1.0,
+            "maxDistance": 500.0
+        },
+        {
+            "Id": 1,
+            "Name": "Sound2",
+            "Type": 1,
+            "ClipPath": "",
+            "ClipName": "",
+            "isLoop": false,
+            "volume": 1.0,
+            "pitch": 1.0,
+            "spatialBlend": 0.0,
+            "minDistance": 1.0,
+            "maxDistance": 500.0
+        }
+    ]
+}

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfItem>
+  <Item>
+    <id>0</id>
+    <name>name0</name>
+    <number>0</number>
+    <character>1</character>
+    <charactername>Tom</charactername>
+    <sentence>It would be a privilege to have my heart broken by you</sentence>
+  </Item>
+  <Item>
+    <id>1</id>
+    <name>name1</name>
+    <number>0</number>
+    <character>2</character>
+    <charactername>Cavin</charactername>
+    <sentence>The only way you're gonna suvivie is to do what you think is right</sentence>
+  </Item>
+  <Item>
+    <id>2</id>
+    <name>name2</name>
+    <number>0</number>
+    <character>1</character>
+    <charactername>Tom</charactername>
+    <sentence>Life isn't always what one like</sentence>
+  </Item>
+  <Item>
+    <id>3</id>
+    <name>name3</name>
+    <number>1</number>
+    <character>3</character>
+    <charactername>홍길동</charactername>
+    <sentence>홍판서가 용꿈을 꾸고 태어난 홍길동은 어려서부터 재주가 뛰어났다</sentence>
+  </Item>
+  <Item>
+    <id>4</id>
+    <name>name4</name>
+    <number>1</number>
+    <character>0</character>
+    <charactername>허준</charactername>
+    <sentence>홍재상의 사랑을 받지만 천비소생이라 호부호형을 하지 못한다</sentence>
+  </Item>
+  <Item>
+    <id>5</id>
+    <name>name5</name>
+    <number>1</number>
+    <character>4</character>
+    <charactername>단비</charactername>
+    <sentence>홍길동의 비범한 재주는 오히려 화근으로 작용하여 목숨의 위협을 받게 된다</sentence>
+  </Item>
+  <Item>
+    <id>6</id>
+    <name>name6</name>
+    <number>1</number>
+    <character>3</character>
+    <charactername>홍길동</charactername>
+    <sentence>홍길동은 서울에 올라와 병조판서가 된다 그뒤 고국을 떠나 율도국을 발견한다</sentence>
+  </Item>
+  <Item>
+    <id>7</id>
+    <name>name7</name>
+    <number>2</number>
+    <character>5</character>
+    <charactername>Jane</charactername>
+    <sentence>Rize and rise again Until labs become lions</sentence>
+  </Item>
+  <Item>
+    <id>8</id>
+    <name>name8</name>
+    <number>2</number>
+    <character>5</character>
+    <charactername>Jane</charactername>
+    <sentence>I want to enjoy things and have fun and live like every day si the last day</sentence>
+  </Item>
+</ArrayOfItem>

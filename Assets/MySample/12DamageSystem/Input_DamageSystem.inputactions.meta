@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 52b27176124e3d644944feecd84b2760
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 8404be70184654265930450def6a9037, type: 3}
+  generateWrapperCode: 1
+  wrapperCodePath: Assets/MySample/12DamageSystem/Scripts/Input_DamageSystem.cs
+  wrapperClassName: 
+  wrapperCodeNamespace: 

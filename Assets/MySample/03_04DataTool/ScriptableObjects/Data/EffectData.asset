@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28355e5895d07ea4ea3ef1986e950ee7, type: 3}
+  m_Name: EffectData
+  m_EditorClassIdentifier: Assembly-CSharp::MySample.EffectDataSO
+  _guid: 5756df3469cec9d4589ac6b709757185
+  description: 
+  names:
+  - CubeEffect
+  - SpereEffect
+  data:
+  - id: 0
+    name: CubeEffect
+    effectType: 0
+    effectPath: Effect/
+    effectName: CubeEffect
+  - id: 1
+    name: SpereEffect
+    effectType: 0
+    effectPath: Effect/
+    effectName: SphereEffect
